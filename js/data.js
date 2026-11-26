@@ -11,10 +11,10 @@ const D = {
   ],
   // Sample projects. Replace with your real work and GitHub links.
   projects: [
-    ["Weather Dashboard", "Search any city and see live weather, built with a public API.", ["HTML", "CSS", "JavaScript"], "https://github.com/coderafroj", "#5B7CFF"],
-    ["Expense Tracker", "A Python tool to log daily spending and view totals by category.", ["Python"], "https://github.com/coderafroj", "#FFB547"],
-    ["Bank System", "Accounts, deposits and withdrawals modelled with Java OOP.", ["Java", "OOP"], "https://github.com/coderafroj", "#3DD6A5"],
-    ["Your next project", "A placeholder card. Add your newest project here.", ["Idea"], "https://github.com/coderafroj", "#C084FC"]
+    ["Weather Dashboard", "Search any city and see live weather, built with a public API.", ["HTML", "CSS", "JavaScript"], "https://github.com/codaramaan", "#5B7CFF"],
+    ["Expense Tracker", "A Python tool to log daily spending and view totals by category.", ["Python"], "https://github.com/codaramaan", "#FFB547"],
+    ["Bank System", "Accounts, deposits and withdrawals modelled with Java OOP.", ["Java", "OOP"], "https://github.com/codaramaan", "#3DD6A5"],
+    ["Your next project", "A placeholder card. Add your newest project here.", ["Idea"], "https://github.com/codaramaan", "#C084FC"]
   ],
   // Sample places. Replace with your own trips.
   trips: [
@@ -29,12 +29,12 @@ const D = {
     "Dost bole 'ek minute mein ho jayega'. Bhai, ye wahi minute hai jo Windows update mein bhi lagta hai.",
     "Travel plan: 10 log, 10 opinions, 0 tickets. Final destination: group chat."
   ],
-  email: "hello@coderafroj.me",
+  email: "codaramaan.dev@gmail.com",
    // [label, url, icon]
   socials: [
-    ["Instagram", "https://instagram.com/coderafroj", "instagram"],
-    ["X", "https://x.com/coderafroj", "x"],
-    ["LinkedIn", "https://www.linkedin.com/in/coderafroj", "linkedin"],
-    ["GitHub", "https://github.com/coderafroj", "github"]
+    ["Instagram", "https://instagram.com/amaan_raza_7771", "instagram"],
+    ["X", "https://x.com/codarafroj", "x"],
+    ["LinkedIn", "https://in.linkedin.com/in/c-o-d-e-r-a-f-r-o-j-6a626729a", "linkedin"],
+    ["GitHub", "https://github.com/codaramaan", "github"]
   ]
 };
