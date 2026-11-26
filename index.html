@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coderamaan | BCA Student & Web Developer</title>
+<meta name="description" content="Portfolio of Coderamaan (developed by coderafroj): BCA student at Invertis University building with HTML, CSS, JavaScript, Python and Java.">
+<meta name="theme-color" content="#0A0E1A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="load"><b id="pct">0</b></div>
+<i class="bar"></i><i class="cur"></i>
+<header class="nav">
+  <a class="logo" href="#top">coderamaan</a>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#travel">Travel</a><a href="#fun">Backchodi</a><a class="pill" href="#contact">Contact</a></nav>
+</header>
+<nav class="dock" aria-label="Quick navigation"><a href="#top">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#fun">Fun</a><a href="#contact">Contact</a></nav>
+<main id="top">
+  <section class="hero" data-s="top">
+    <div class="au"><i></i><i></i></div><canvas id="cv"></canvas>
+    <div class="hero-in">
+      <p class="status"><span></span>Open to internships and projects</p>
+      <h1 id="name" aria-label="Coderamaan"></h1>
+      <p class="role" id="role"></p>
+      <p class="sub" id="sub"></p>
+      <div class="cta"><a class="btn mag" href="#work">View my work</a><a class="btn ghost mag" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="marq" aria-hidden="true"><div id="mq"></div></div>
+  </section>
+  <section class="sec" id="about" data-s="about"><h2>About me</h2><p class="big" id="about-t"></p></section>
+  <section class="sec" id="skills"><h2>Skills</h2><div class="tiles" id="tiles"></div></section>
+  <section class="sec" id="work" data-s="work"><h2>Selected projects</h2><div id="cards"></div></section>
+  <section id="travel"><div class="track" id="track"></div></section>
+  <section class="sec" id="fun" data-s="fun"><h2>Backchodi corner</h2>
+    <div class="joke"><p id="joke"></p><button class="btn mag" id="more">Ek aur sunao</button></div></section>
+  <section class="sec" id="contact" data-s="contact">
+    <div class="pass">
+      <h2>Let's build something together.</h2>
+      <div class="pg"><div><small>Passenger</small><b>Coderamaan</b></div><div><small>From</small><b>Invertis University</b></div><div><small>To</small><b>Your next project</b></div></div>
+      <a class="btn mag" id="mail" href="#">Send an email</a>
+    </div>
+    <div class="soc" id="soc"></div>
+  </section>
+</main>
+<footer class="foot"><span>© 2026 Coderamaan</span><span>Developed by <a href="https://coderafroj.me" target="_blank" rel="noopener">coderafroj</a></span></footer>
+<script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script><script src="vendor/lenis.min.js"></script>
+<script src="js/data.js"></script><script src="js/main.js"></script>
+</body>
+</html>
