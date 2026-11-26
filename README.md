@@ -15,3 +15,4 @@ Browser: http://localhost:5500  (ya VS Code Live Server)
 ## Host (free)
 Folder ko GitHub pe daalo, phir Netlify / Vercel / GitHub Pages pe connect karo. Build command nahi chahiye.
 # codaramaan.github.io
+# codaramaan.github.io
